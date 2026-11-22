@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+venv-build/
+
+# Build artifacts
+build/
+dist/
+
+# Frontend
+node_modules/
+web/frontend/dist/
+
+# Runtime junk
+web/uploads/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store

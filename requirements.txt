@@ -1,0 +1,13 @@
+# pip install -r requirements.txt
+# Floors are the versions this runs on in prod; bump deliberately.
+
+# Web backend
+fastapi>=0.129
+uvicorn>=0.40
+python-multipart>=0.0.22
+
+# Methods/
+polars>=1.38
+numpy>=2.4
+pandas>=3.0
+chardet>=5.2
