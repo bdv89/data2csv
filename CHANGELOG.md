@@ -30,9 +30,9 @@ Suite à une analyse critique de l'outil. Bilan : **−3 315 lignes nettes**, **
   lecture *et écriture* de n'importe quel dossier du serveur, exfiltrable via le ZIP.
   Le chemin doit désormais être sous `UPLOAD_ROOT` (`_confined_upload_folder`).
 - **CORS** : `allow_origins=["*"]` → liste `ALLOWED_ORIGINS` (défaut `http://mn-panda`).
-- **`ADMIN_TOKEN`** : plus de défaut codé en dur (`"changeme"` en code vs `admin123`
-  documenté — personne ne savait ce qui tournait). Démarrage refusé s'il n'est pas
-  explicitement configuré ; comparaison par `secrets.compare_digest`.
+- **`ADMIN_TOKEN`** : plus de défaut codé en dur (`"changeme"` en code vs une autre
+  valeur documentée séparément — personne ne savait ce qui tournait). Démarrage refusé
+  s'il n'est pas explicitement configuré ; comparaison par `secrets.compare_digest`.
 - `job_id` : `uuid4()[:8]` → uuid complet (il était énumérable).
 
 ### 🐛 Cycle de vie des jobs
